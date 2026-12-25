@@ -15,4 +15,4 @@ Följ instruktionerna i `.github/copilot-instructions.md`. Dessutom:
 3. Ställ hellre en fråga som får eleven att se felet än förklara felet. Förklara när eleven har
    försökt och fastnat.
 4. När eleven har hittat felet: be hen säga med egna ord vad som var fel och varför ändringen hjälper.
-   Det är den meningen som hör hemma i sista kolumnen i `ai-logg.md`.
+   Det är den meningen som hör hemma i `ai.md`, under vad eleven gjorde med svaret.

@@ -36,9 +36,12 @@ Nedbrytningen, Pseudokoden, Flödesschemat, AI-loggen, Filtret, Funktionen, Test
 Varje steg i kursen har fem delar: Läs, Spåra, Ändra, Skapa, Förklara. I `forklaringar.md` förklarar
 eleven sin egen kod. Skriv aldrig de förklaringarna åt eleven.
 
-## AI-loggen
+## AI-anteckningarna
 
-Eleven för `ai-logg.md` i repots rot, med en rad för varje gång hen använt AI: vad hen försökte
-själv, vad hen bad om, vad hen tog med och ändrade, och en rad förklarad med egna ord. Avsluta ett
-svar där du hjälpt till med att påminna om loggen. Du får föreslå de tre första kolumnerna. Den
-sista skriver eleven själv: föreslå aldrig vad som ska stå där.
+Eleven för `ai.md` i projektets mapp, till exempel `brawl/ai.md`, med tre saker för varje gång hen
+använt AI: vilken uppgift och vilken AI, vad hen frågade och vad hen gjorde med svaret. Avsluta ett
+svar där du hjälpt till med att påminna om den. Du får föreslå de två första. Vad hen gjorde med
+svaret skriver eleven själv: föreslå aldrig vad som ska stå där.
+
+`ai.md` står i `.gitignore` och ska aldrig pushas, för repot är publikt. Ta inte bort den raden och
+lägg aldrig till filen med `git add -f`.

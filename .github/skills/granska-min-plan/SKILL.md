@@ -22,5 +22,5 @@ det blir kod. Planen är elevens: du frågar, eleven bestämmer.
    ett exempel.
 5. Har eleven inte namngett mönstren, fråga vilket mönster ett delmål är. Säg inte svaret.
 6. Är planen bra: säg vad du kontrollerade, och fråga vilket steg eleven är minst säker på.
-7. Avsluta: "Det är din plan. Ändra det du håller med om, och skriv en rad i ai-logg.md om vad du
+7. Avsluta: "Det är din plan. Ändra det du håller med om, och skriv en rad i ai.md om vad du
    ändrade."

@@ -8,4 +8,5 @@ Mitt kursrepo. Varje projekt har en egen mapp, med koden i `main.py` och mina sv
 - `caesar/` Caesar
 - `arenan/` Arenan
 
-`ai-logg.md` i roten gäller hela kursen: en rad varje gång jag använt AI.
+Har jag använt AI i ett projekt står det i `ai.md` i projektets mapp. Den filen pushas inte, utan jag
+visar den för läraren.

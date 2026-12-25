@@ -23,6 +23,6 @@ Det här är den enda gången i repot du skriver kod åt eleven, och bara den ko
       ska skrivas ut.
 6. Avsluta: "Kör koden och jämför med din plan rad för rad. Gör den något planen inte sa? I
    forklaringar.md: din pseudokod, koden du fick, din kod som den blev och vad du ändrade. Och en
-   rad i ai-logg.md."
+   rad i ai.md."
 
 Skriv aldrig elevens förklaring av koden.
