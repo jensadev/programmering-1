@@ -4,7 +4,7 @@ Vem är det till för, och vilket problem löser det?
 
 ## Så startar du
 
-Vad måste vara installerat, och vad skriver en i terminalen?
+Vad måste vara installerat, i vilken mapp ska terminalen stå, och vad skriver en där?
 
 ## Så fungerar det
 

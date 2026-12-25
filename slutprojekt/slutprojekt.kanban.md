@@ -6,14 +6,6 @@
 
 ## To Do
 
-#### Skriv planen
-<!-- id: task-slutprojekt-planen -->
-I plan.md: vem programmet är till för, vilket problem det löser och fem krav.
-
-#### En väg in och en väg ut
-<!-- id: task-slutprojekt-in-och-ut -->
-Programmet startar, säger vad det är och går att avsluta.
-
 ## In Progress
 
 ## Done
