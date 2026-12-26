@@ -8,7 +8,7 @@ Vad måste vara installerat, i vilken mapp ska terminalen stå, och vad skriver 
 
 ## Så fungerar det
 
-Vad kan en göra i programmet? Var i koden ligger det som programmet håller reda på?
+Vad kan en göra i programmet? Klistra in några rader ur terminalen som visar det, med tre ` på raden före och efter.
 
 ## Det som ändrades
 

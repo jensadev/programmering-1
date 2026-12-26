@@ -1,7 +1,6 @@
 # Programmering 1
 
-Mitt kursrepo. Varje projekt har en egen mapp, med koden i `main.py` och mina svar på Förklara i
-`forklaringar.md`.
+Mitt kursrepo för [kursen Programmering 1](https://programmering-1.jensa.dev). Varje projekt har en egen mapp, med koden i `main.py`.
 
 - `textaventyret/` Textäventyret
 - `brawl/` Brawl
